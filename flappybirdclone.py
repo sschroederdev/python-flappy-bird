@@ -25,6 +25,7 @@ high_score = 0
 font = pygame.font.Font('freesansbold.ttf', 32)
 birdPos = (251,300)
 gamestate = 'start'
+
 #window
 win_width = 551
 win_height = 720
